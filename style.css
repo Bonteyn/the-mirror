@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: radial-gradient(ellipse at center, #020611 0%, #000000 100%);
+  font-family: 'Orbitron', sans-serif;
+  color: #00bfff;
+}
+
+#globe-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 1;
+}
+
+/* теперь надпись в правом нижнем углу */
+.overlay {
+  position: absolute;
+  bottom: 3%;
+  right: 3%;
+  text-align: right;
+  z-index: 10;
+  color: #aeeaff;
+  text-shadow: 0 0 15px #0077ff;
+  opacity: 0.75;
+}
+
+.overlay h1 {
+  font-size: 1.8em;
+  margin: 0;
+  letter-spacing: 4px;
+  animation: glow 6s infinite alternate;
+}
+
+.overlay p {
+  font-size: 0.9em;
+  margin-top: 4px;
+  color: #66ccff;
+  opacity: 0.8;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px #00bfff, 0 0 20px #0077ff; }
+  to   { text-shadow: 0 0 25px #66ffff, 0 0 50px #00ccff; }
+}
+
